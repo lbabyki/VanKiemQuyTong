@@ -9,17 +9,17 @@ const isMobile =
   ) || window.innerWidth < 768;
 
 export const CONFIG = {
-  swordCount: isMobile ? 300 : 500,
+  swordCount: isMobile ? 300 : 600,
   pathHistoryLength: 300,
   maxSpeed: 25,
-  sprintSpeed: 50,
-  steerForce: 28,
+  sprintSpeed: 100,
+  steerForce: 32,
   separationDist: 3,
   separationForce: 10,
   noiseScale: 0.3, // 噪声缩放
   noiseStrength: 1, // 噪声强度
   formationRadius: 1.5, // 剑阵半径
-  dragonDensity: 0.8, // 龙卷模式密度
+  dragonDensity: 1, // 龙卷模式密度
   // 护盾模式参数
   shieldRadius: 18, // 护盾球体半径
   shieldOrbitSpeed: 2.5, // 轨道旋转速度
